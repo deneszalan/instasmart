@@ -17,9 +17,64 @@
       "explanation": "About €16, or 5,900 forints, in our model. That is €11,600 a year for about 728 hours of collecting coins, cleaning, refilling and small repairs."
     },
     {
+      "type": "video",
+      "src": "opening.mp4",
+      "poster": "opening.jpg",
+      "alt": "Animation: a drawn four-bay self-service car wash under a canopy with cars and foam, labels for the bank and the bills, the result of about €16 an hour, and the title card: What does a car wash really leave you?",
+      "fit": "contain",
+      "animation": true,
+      "credit": "Bottom Line · original animation · AI narration · the opening of the film",
+      "music": "“Vibing Over Venus” Kevin MacLeod (incompetech.com) · CC BY 4.0",
+      "ratings": {
+        "complexity": 3,
+        "shock": 5
+      }
+    },
+    {
+      "type": "chart",
+      "heading": "What a year of the car wash leaves you, against the bond",
+      "items": [
+        {
+          "label": "Our model, 12 cars a day",
+          "value": 11600,
+          "emphasis": true
+        },
+        {
+          "label": "Takings 20% lower",
+          "value": 4500
+        },
+        {
+          "label": "Loan 2 points dearer",
+          "value": 9700
+        },
+        {
+          "label": "16 cars a bay a day",
+          "value": 25000
+        },
+        {
+          "label": "The bond, no work",
+          "value": 6100
+        }
+      ],
+      "unit": "€ a year",
+      "note": "Model calculation, cars a bay a day; MÁP Plusz 2031/M6 at 5.47%, tax-free, on €110,700"
+    },
+    {
       "type": "text",
       "heading": "What would make it work",
       "text": "Everything turns on the number of cars: each extra car a bay a day adds about €3,000 a year to what you keep. Below about 8 a bay a day, the wash makes a loss; at about 10, it only matches the bond. So the version that works starts with a busy site and no rival close by, prepaid cards for winter, and a lean build."
+    },
+    {
+      "type": "quiz",
+      "question": "Below about how many cars a bay a day does our model car wash start to make a loss?",
+      "options": [
+        "About 8",
+        "About 3",
+        "About 16",
+        "About 26"
+      ],
+      "answer": 0,
+      "explanation": "Below about 8 cars a bay a day it makes a loss; at about 10 it only matches the bond; at 16 it leaves about €25,000 a year, or €34 an hour."
     }
   ],
   "tags": [

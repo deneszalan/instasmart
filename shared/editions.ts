@@ -264,7 +264,7 @@ export const EDITIONS = {
       economics: { name: 'Services', handle: 'bottomline.services', emoji: '🧽', gradient: ['#0f2f31', '#b45309'], scope: 'Businesses that sell a service, from car washes to laundries, worked through to what the owner keeps' },
     },
     films: {
-      economics: 'What does a self-service car wash really leave you?',
+      economics: 'What does a car wash really leave you?',
     },
     storageKey: 'bottomline:v1',
     wiki: false,

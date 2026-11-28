@@ -14,7 +14,7 @@ export function Films() {
   return (
     <div className="films">
       <h1 className="view-title">{t('The films')}</h1>
-      <p className="films__intro">{t('One long film for each section, 5 to 10 minutes.')}</p>
+      <p className="films__intro">{t('One long film for each section.')}</p>
       <ul className="films__list">
         {[...ready, ...soon].map((field) => {
           const film = filmFor(field);

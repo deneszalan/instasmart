@@ -272,7 +272,7 @@ export const hu: Record<string, string> = {
   'Close the film': 'Film bezárása',
   'Turn your phone sideways for a bigger picture.': 'Fordítsd fekvőbe a telefont, így nagyobb lesz a kép.',
   'The films': 'A filmek',
-  'One long film for each section, 5 to 10 minutes.': 'Minden témakörhöz egy hosszabb, 5–10 perces film.',
+  'One long film for each section.': 'Minden témakörhöz egy hosszabb film.',
   'English version': 'Angol változat',
   'Coming soon': 'Hamarosan',
   'Cabinet of 18: {a} Smallholders, {b} Social Democrats, {c} Communists, {d} National Peasants': '18 tagú kormány: {a} kisgazda, {b} szociáldemokrata, {c} kommunista, {d} parasztpárti',
