@@ -1,0 +1,437 @@
+{
+ "duration": 653.74,
+ "lines": [
+  {
+   "key": "o1",
+   "start": 1,
+   "natural": 4.28,
+   "measured": 1
+  },
+  {
+   "key": "o2",
+   "start": 5.85,
+   "natural": 5.08,
+   "measured": 31
+  },
+  {
+   "key": "o3",
+   "start": 11.5,
+   "natural": 5.17,
+   "measured": 61
+  },
+  {
+   "key": "o4",
+   "start": 17.24,
+   "natural": 6.95,
+   "measured": 91
+  },
+  {
+   "key": "o5",
+   "start": 24.76,
+   "natural": 4.7,
+   "measured": 121
+  },
+  {
+   "key": "p1",
+   "start": 36.98,
+   "natural": 5.28,
+   "measured": 151
+  },
+  {
+   "key": "p2",
+   "start": 42.83,
+   "natural": 9.18,
+   "measured": 181
+  },
+  {
+   "key": "p3",
+   "start": 52.58,
+   "natural": 5.28,
+   "measured": 211
+  },
+  {
+   "key": "p4",
+   "start": 58.43,
+   "natural": 7.17,
+   "measured": 241
+  },
+  {
+   "key": "p5",
+   "start": 66.17,
+   "natural": 11.97,
+   "measured": 271
+  },
+  {
+   "key": "b1",
+   "start": 82.86,
+   "natural": 8.07,
+   "measured": 301
+  },
+  {
+   "key": "b2",
+   "start": 91.5,
+   "natural": 11.15,
+   "measured": 331
+  },
+  {
+   "key": "b3",
+   "start": 103.22,
+   "natural": 6.22,
+   "measured": 361
+  },
+  {
+   "key": "b4",
+   "start": 110.41,
+   "natural": 10.18,
+   "measured": 391
+  },
+  {
+   "key": "b5",
+   "start": 121.16,
+   "natural": 7.55,
+   "measured": 421
+  },
+  {
+   "key": "b6",
+   "start": 129.28,
+   "natural": 10.18,
+   "measured": 451
+  },
+  {
+   "key": "b7",
+   "start": 140.03,
+   "natural": 9.32,
+   "measured": 481
+  },
+  {
+   "key": "b8",
+   "start": 149.92,
+   "natural": 5.95,
+   "measured": 511
+  },
+  {
+   "key": "b9",
+   "start": 156.44,
+   "natural": 7.67,
+   "measured": 541
+  },
+  {
+   "key": "b10",
+   "start": 164.68,
+   "natural": 10.7,
+   "measured": 571
+  },
+  {
+   "key": "m1",
+   "start": 181.5,
+   "natural": 7.65,
+   "measured": 601
+  },
+  {
+   "key": "m2",
+   "start": 189.72,
+   "natural": 6.25,
+   "measured": 631
+  },
+  {
+   "key": "m3",
+   "start": 196.54,
+   "natural": 12.28,
+   "measured": 661
+  },
+  {
+   "key": "m5",
+   "start": 209.39,
+   "natural": 10.72,
+   "measured": 691
+  },
+  {
+   "key": "y1",
+   "start": 225.83,
+   "natural": 7.03,
+   "measured": 721
+  },
+  {
+   "key": "y2",
+   "start": 233.43,
+   "natural": 9.62,
+   "measured": 751
+  },
+  {
+   "key": "y3",
+   "start": 243.62,
+   "natural": 9.5,
+   "measured": 781
+  },
+  {
+   "key": "y4",
+   "start": 253.69,
+   "natural": 5.78,
+   "measured": 811
+  },
+  {
+   "key": "y5",
+   "start": 260.04,
+   "natural": 7.65,
+   "measured": 841
+  },
+  {
+   "key": "y6",
+   "start": 268.26,
+   "natural": 7.28,
+   "measured": 871
+  },
+  {
+   "key": "y7",
+   "start": 276.71,
+   "natural": 9.18,
+   "measured": 901
+  },
+  {
+   "key": "y8",
+   "start": 286.46,
+   "natural": 4.85,
+   "measured": 931
+  },
+  {
+   "key": "r1",
+   "start": 297.03,
+   "natural": 3.9,
+   "measured": 961
+  },
+  {
+   "key": "r2",
+   "start": 301.5,
+   "natural": 8.75,
+   "measured": 991
+  },
+  {
+   "key": "r3",
+   "start": 310.82,
+   "natural": 5.05,
+   "measured": 1021
+  },
+  {
+   "key": "r4",
+   "start": 316.44,
+   "natural": 12.5,
+   "measured": 1051
+  },
+  {
+   "key": "r5",
+   "start": 329.51,
+   "natural": 8.68,
+   "measured": 1081
+  },
+  {
+   "key": "r6",
+   "start": 338.76,
+   "natural": 11.2,
+   "measured": 1111
+  },
+  {
+   "key": "r7",
+   "start": 350.53,
+   "natural": 6.7,
+   "measured": 1141
+  },
+  {
+   "key": "r8",
+   "start": 357.8,
+   "natural": 4.45,
+   "measured": 1171
+  },
+  {
+   "key": "r9",
+   "start": 362.82,
+   "natural": 10,
+   "measured": 1201
+  },
+  {
+   "key": "t1",
+   "start": 378.94,
+   "natural": 8.35,
+   "measured": 1231
+  },
+  {
+   "key": "t2",
+   "start": 387.86,
+   "natural": 8.2,
+   "measured": 1261
+  },
+  {
+   "key": "t3",
+   "start": 396.63,
+   "natural": 8.85,
+   "measured": 1291
+  },
+  {
+   "key": "t4",
+   "start": 406.05,
+   "natural": 8.88,
+   "measured": 1321
+  },
+  {
+   "key": "t5",
+   "start": 415.5,
+   "natural": 5.72,
+   "measured": 1351
+  },
+  {
+   "key": "t6",
+   "start": 421.79,
+   "natural": 10.22,
+   "measured": 1381
+  },
+  {
+   "key": "t7",
+   "start": 432.58,
+   "natural": 8.15,
+   "measured": 1411
+  },
+  {
+   "key": "t8",
+   "start": 441.3,
+   "natural": 6.53,
+   "measured": 1441
+  },
+  {
+   "key": "t9",
+   "start": 449.2,
+   "natural": 5.72,
+   "measured": 1471
+  },
+  {
+   "key": "t10",
+   "start": 455.49,
+   "natural": 7.25,
+   "measured": 1501
+  },
+  {
+   "key": "t11",
+   "start": 464.31,
+   "natural": 8.7,
+   "measured": 1531
+  },
+  {
+   "key": "g1",
+   "start": 478.73,
+   "natural": 6.25,
+   "measured": 1561
+  },
+  {
+   "key": "g2",
+   "start": 485.55,
+   "natural": 9.03,
+   "measured": 1591
+  },
+  {
+   "key": "g3",
+   "start": 495.15,
+   "natural": 4.8,
+   "measured": 1621
+  },
+  {
+   "key": "g4",
+   "start": 500.52,
+   "natural": 5.6,
+   "measured": 1651
+  },
+  {
+   "key": "g5",
+   "start": 507.09,
+   "natural": 11.72,
+   "measured": 1681
+  },
+  {
+   "key": "g6",
+   "start": 519.38,
+   "natural": 5.95,
+   "measured": 1711
+  },
+  {
+   "key": "x1",
+   "start": 531.05,
+   "natural": 5.83,
+   "measured": 1741
+  },
+  {
+   "key": "x2",
+   "start": 537.45,
+   "natural": 8.53,
+   "measured": 1771
+  },
+  {
+   "key": "x3",
+   "start": 546.95,
+   "natural": 8.05,
+   "measured": 1801
+  },
+  {
+   "key": "x4",
+   "start": 555.57,
+   "natural": 5.38,
+   "measured": 1831
+  },
+  {
+   "key": "x5",
+   "start": 561.52,
+   "natural": 10.9,
+   "measured": 1861
+  },
+  {
+   "key": "x6",
+   "start": 572.99,
+   "natural": 4.03,
+   "measured": 1891
+  },
+  {
+   "key": "w1",
+   "start": 582.74,
+   "natural": 5.3,
+   "measured": 1921
+  },
+  {
+   "key": "w2",
+   "start": 588.61,
+   "natural": 6.25,
+   "measured": 1951
+  },
+  {
+   "key": "w3",
+   "start": 595.43,
+   "natural": 8.5,
+   "measured": 1981
+  },
+  {
+   "key": "w4",
+   "start": 605.1,
+   "natural": 9.07,
+   "measured": 2011
+  },
+  {
+   "key": "w5",
+   "start": 614.74,
+   "natural": 4.28,
+   "measured": 2041
+  },
+  {
+   "key": "w6",
+   "start": 619.59,
+   "natural": 9.97,
+   "measured": 2071
+  },
+  {
+   "key": "w7",
+   "start": 630.13,
+   "natural": 8.07,
+   "measured": 2101
+  },
+  {
+   "key": "w8",
+   "start": 638.77,
+   "natural": 5.85,
+   "measured": 2131
+  }
+ ]
+}
