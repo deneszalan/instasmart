@@ -251,12 +251,34 @@ export const EDITIONS = {
       },
     },
   },
+  bottomline: {
+    id: 'bottomline',
+    name: 'Bottom Line',
+    lang: 'en',
+    description:
+      'Bottom Line: one business idea at a time, worked through with real numbers: what it costs to start, what it takes in, what the bank and the taxes take, and what is left for the owner.',
+    dir: 'editions/bottomline',
+    path: 'bottomline',
+    fields: ['economics'],
+    fieldText: {
+      economics: { name: 'Services', handle: 'bottomline.services', emoji: '🧽', gradient: ['#0f2f31', '#b45309'], scope: 'Businesses that sell a service, from car washes to laundries, worked through to what the owner keeps' },
+    },
+    films: {
+      economics: 'What does a self-service car wash really leave you?',
+    },
+    storageKey: 'bottomline:v1',
+    wiki: false,
+    offline: true,
+    authors: true,
+    about:
+      'Every figure comes from a public source or is marked as an assumption, and every post links its sources. The sums are model calculations: check them for your own case. Posts marked AI were written by an AI.',
+  },
 } as const satisfies Record<string, Edition>;
 
 export type EditionId = keyof typeof EDITIONS;
 export const EDITION_IDS = Object.keys(EDITIONS) as EditionId[];
 
-/** The edition a Vite mode builds: `--mode lesefutter` builds Lesefutter, `--mode roma` Roma, `--mode tunisia` Tunisia 1943; any other mode builds Reckon. */
+/** The edition a Vite mode builds: `--mode lesefutter` builds Lesefutter, `--mode roma` Roma, `--mode tunisia` Tunisia 1943, `--mode hungary` Hungary 1956, `--mode bottomline` Bottom Line; any other mode builds Reckon. */
 export function editionForMode(mode: string): Edition {
   return mode in EDITIONS ? EDITIONS[mode as EditionId] : EDITIONS.reckon;
 }
