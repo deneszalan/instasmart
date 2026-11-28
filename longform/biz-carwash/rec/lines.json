@@ -1,0 +1,290 @@
+[
+ {
+  "key": "o1",
+  "spoken": "Four wash bays, a canopy, a coin slot, and nobody behind a counter."
+ },
+ {
+  "key": "o2",
+  "spoken": "A self-service car wash looks like the perfect business, running by itself day and night."
+ },
+ {
+  "key": "o3",
+  "spoken": "So what does one in Hungary really leave its owner, after the bank, the bills and the taxes?"
+ },
+ {
+  "key": "o4",
+  "spoken": "We built one on paper, from real prices and tax rules. It comes to about 16 euros an hour of your time."
+ },
+ {
+  "key": "o5",
+  "spoken": "But hold that number. Your money could also earn something while you do nothing at all."
+ },
+ {
+  "key": "p1",
+  "spoken": "Here is our model car wash, in Kech-keh-mate, a county town south-east of Budapest."
+ },
+ {
+  "key": "p2",
+  "spoken": "The plot is 1,500 square metres on a busy road at the edge of town. Kärcher suggests at least that much for three bays with vacuums."
+ },
+ {
+  "key": "p3",
+  "spoken": "We buy the land, and put up four wash bays under one canopy, with two vacuum points."
+ },
+ {
+  "key": "p4",
+  "spoken": "Drivers pay by coin, card or phone and wash their own cars. You run it through a small company, beside your day job."
+ },
+ {
+  "key": "p5",
+  "spoken": "We show money in euros, at the central bank's rate of the 27th of November 2026, which was 369 point 7 forints to the euro. Where we guess, we say so."
+ },
+ {
+  "key": "b1",
+  "spoken": "First, what it costs to open, without VAT, which the company gets back, from a builders' guide for 2026, dealers and listings."
+ },
+ {
+  "key": "b2",
+  "spoken": "The biggest item is the land. Kech-keh-mate plots run from about 7,400 forints a square metre for big industrial land, to 48,000 for building plots."
+ },
+ {
+  "key": "b3",
+  "spoken": "We assume 25,000 forints a square metre, which makes €101,000 for the plot."
+ },
+ {
+  "key": "b4",
+  "spoken": "Each bay needs a heated slab with drains, for between 2.5 and 5.5 million forints, and a steel canopy, for 2 to 3.8 million more."
+ },
+ {
+  "key": "b5",
+  "spoken": "The heart of it is the wash technology, the pumps, softener, water heater, controls, and terminals for coins, cards and an app."
+ },
+ {
+  "key": "b6",
+  "spoken": "The guide gives between 25 and 58 million forints for four bays, and this spring a dealer offered two bays at a trade-fair price of 19.9 million."
+ },
+ {
+  "key": "b7",
+  "spoken": "We take 38 million, about €103,000. Vacuums, a change machine and cameras add €14,600."
+ },
+ {
+  "key": "b8",
+  "spoken": "Dirty water must pass a sludge and oil trap before the sewer, for about €8,100."
+ },
+ {
+  "key": "b9",
+  "spoken": "The driveway, utility connections, plans, permits and first chemicals add about €67,400."
+ },
+ {
+  "key": "b10",
+  "spoken": "Altogether, opening costs about €369,000, or €268,000 without the land, inside the guide's range for four bays."
+ },
+ {
+  "key": "m1",
+  "spoken": "Few people have that to spare. So you put in 30 percent of your own, about €111,000, and borrow the rest."
+ },
+ {
+  "key": "m2",
+  "spoken": "Hungary has a state-backed loan for this, the Say-chen-yee Micro-loan Max Plus, which new firms can get too."
+ },
+ {
+  "key": "m3",
+  "spoken": "Thanks to a state subsidy, its interest is fixed at 3 percent for up to ten years, against a central bank base rate of 5.5 percent. The lender will want security, such as a mortgage on the site."
+ },
+ {
+  "key": "m5",
+  "spoken": "Borrowing €258,000 over ten years means paying back about €29,900 a year, or 922,000 forints a month."
+ },
+ {
+  "key": "y1",
+  "spoken": "Now the takings. Self-service washes here charge by the minute, usually between 100 and 300 forints."
+ },
+ {
+  "key": "y2",
+  "spoken": "We charge 300 forints a minute, and assume a 6-minute wash, which brings in 1,800 forints. One driver in three also vacuums."
+ },
+ {
+  "key": "y3",
+  "spoken": "How many cars? A 2023 business plan for a wash in Dyurn-dyursh counted on about 26 a bay a day. We assume a more careful 12."
+ },
+ {
+  "key": "y4",
+  "spoken": "But the year isn't even. In January frost, a bay sees only about 7 cars a day."
+ },
+ {
+  "key": "y5",
+  "spoken": "In spring, with road salt and pollen to wash off, it climbs to over 15. Rainy weeks and summer holidays pull it back."
+ },
+ {
+  "key": "y6",
+  "spoken": "Over the year, that makes about 17,500 washes, and takings of €93,200."
+ },
+ {
+  "key": "y7",
+  "spoken": "But that includes 27 percent VAT, the highest standard rate in the European Union, so €19,800 goes to the tax office."
+ },
+ {
+  "key": "y8",
+  "spoken": "That leaves the company €73,400 of real takings."
+ },
+ {
+  "key": "r1",
+  "spoken": "Each wash uses about 80 litres of water, by Kärcher's figure."
+ },
+ {
+  "key": "r2",
+  "spoken": "Businesses pay one national tariff, since July 623 forints a cubic metre for water and 954 for sewage."
+ },
+ {
+  "key": "r3",
+  "spoken": "With the meter fees, water and sewage cost about €6,500 a year."
+ },
+ {
+  "key": "r4",
+  "spoken": "Electricity for the pumps, lights and frost protection costs about €5,100 at 2026 business prices, and gas to heat the water and the floor €3,800."
+ },
+ {
+  "key": "r5",
+  "spoken": "Foam, shampoo, wax and softener salt cost about 120 forints a wash, our guess, so €5,700."
+ },
+ {
+  "key": "r6",
+  "spoken": "Card fees and the link that reports every sale cost about €2,800, and we set aside 3 percent of the machines' price for repairs, €3,500."
+ },
+ {
+  "key": "r7",
+  "spoken": "Insurance, cleaning, security, an accountant, the bank and a phone add about €5,400."
+ },
+ {
+  "key": "r8",
+  "spoken": "And your own time? We pay you nothing here. What's left at the bottom is your pay."
+ },
+ {
+  "key": "r9",
+  "spoken": "Running costs come to about €32,700 a year. That leaves €40,700, before the loan, the wear and the taxes."
+ },
+ {
+  "key": "t1",
+  "spoken": "First, Kech-keh-mate's local business tax takes 2 percent of the takings less materials and energy, about €1,100."
+ },
+ {
+  "key": "t2",
+  "spoken": "The machines wear out over about ten years, and the build over 25. That wear costs €17,700 a year."
+ },
+ {
+  "key": "t3",
+  "spoken": "In a typical year of the loan, interest takes €4,100. That leaves a profit of €17,800 before tax."
+ },
+ {
+  "key": "t4",
+  "spoken": "The company pays 9 percent corporate tax. The small business tax, called kee-vah, would take 10 percent of what you pay out, almost the same here."
+ },
+ {
+  "key": "t5",
+  "spoken": "We pick corporate tax, €1,600, and pay the rest out to you as a dividend."
+ },
+ {
+  "key": "t6",
+  "spoken": "On it you pay 15 percent income tax, and 13 percent social contribution tax, until your year's income reaches 7.7 million forints."
+ },
+ {
+  "key": "t7",
+  "spoken": "We count both in full. If the wash were your only job, you'd also owe social insurance, about €3,300 a year."
+ },
+ {
+  "key": "t8",
+  "spoken": "So here is the bottom line. In a typical year, the wash leaves you about €11,600."
+ },
+ {
+  "key": "t9",
+  "spoken": "For that, you work about two hours a day, collecting coins, cleaning, refilling, and fixing jams."
+ },
+ {
+  "key": "t10",
+  "spoken": "That's 728 hours a year, so you earn about 16 euros an hour, or 5,900 forints."
+ },
+ {
+  "key": "t11",
+  "spoken": "One catch. While the loan runs, repayments leave only about €8,000 of cash a year, as the rest of your profit pays off the loan."
+ },
+ {
+  "key": "g1",
+  "spoken": "Now the fair comparison. You could simply lend your €111,000 to the Hungarian state."
+ },
+ {
+  "key": "g2",
+  "spoken": "Its retail bond, the Hungarian Government Bond Plus, series 2031 M6, pays 5 percent, rising to 6, over five years."
+ },
+ {
+  "key": "g3",
+  "spoken": "That's a yield of 5.47 percent a year, and the interest is free of tax."
+ },
+ {
+  "key": "g4",
+  "spoken": "So your money alone would earn about €6,100 a year, for zero hours of work."
+ },
+ {
+  "key": "g5",
+  "spoken": "The wash leaves you €11,600. The extra €5,600 is what your 728 hours earn, about €7.70 an hour."
+ },
+ {
+  "key": "g6",
+  "spoken": "That's a little over twice the minimum wage per hour after tax, with all the risks of a business on top."
+ },
+ {
+  "key": "x1",
+  "spoken": "Now let's push it. With a loan 2 points dearer, you'd keep €9,700 a year."
+ },
+ {
+  "key": "x2",
+  "spoken": "If a rival opens nearby, or it's a rainy year, and takings fall by a fifth, you keep just €4,500, less than the bond."
+ },
+ {
+  "key": "x3",
+  "spoken": "If the forint weakens by 10 percent, imported machines, parts and chemicals cost more, and you keep €10,200."
+ },
+ {
+  "key": "x4",
+  "spoken": "And if electricity and gas cost half as much again, you keep €8,800."
+ },
+ {
+  "key": "x5",
+  "spoken": "Drought is a risk too. In August 2026, amid a water shortage, OMV shut all 130 of its own car washes in Hungary until further notice."
+ },
+ {
+  "key": "x6",
+  "spoken": "So the business stands or falls on one thing above all, the number of cars."
+ },
+ {
+  "key": "w1",
+  "spoken": "Each extra car per bay per day adds about €3,000 a year to what you keep."
+ },
+ {
+  "key": "w2",
+  "spoken": "Below about 8 cars a bay a day, the wash makes a loss. At about 10, it only matches the bond."
+ },
+ {
+  "key": "w3",
+  "spoken": "At 16 a day, still far below the Dyurn-dyursh plan, it leaves you about €25,000, or 34 euros an hour."
+ },
+ {
+  "key": "w4",
+  "spoken": "So the version that works starts with the site, a busy spot near a supermarket or DIY store, as Kärcher advises, with no rival close by."
+ },
+ {
+  "key": "w5",
+  "spoken": "Prepaid cards and loyalty deals help keep regulars coming in winter."
+ },
+ {
+  "key": "w6",
+  "spoken": "And keep the build lean. This October, a Miskolc car wash firm in liquidation had its used kit valued at 20 million forints, about half the price of new."
+ },
+ {
+  "key": "w7",
+  "spoken": "The plain takeaway? A self-service wash isn't passive income. It's a part-time job that pays fairly, but only if the cars come."
+ },
+ {
+  "key": "w8",
+  "spoken": "Before you build, count the cars that pass, check your own prices and tariffs, and set it against the bond."
+ }
+]

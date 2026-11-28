@@ -1,0 +1,287 @@
+1
+00:00:01,000 --> 00:00:05,770
+Four wash bays, a canopy, a coin slot, and nobody behind a counter.
+
+2
+00:00:05,850 --> 00:00:11,420
+A self-service car wash looks like the perfect business, running by itself day and night.
+
+3
+00:00:11,500 --> 00:00:17,160
+So what does one in Hungary really leave its owner, after the bank, the bills and the taxes?
+
+4
+00:00:17,240 --> 00:00:24,680
+We built one on paper, from real prices and tax rules. It comes to about €16 an hour of your time.
+
+5
+00:00:24,760 --> 00:00:31,180
+But hold that number. Your money could also earn something while you do nothing at all.
+
+6
+00:00:36,980 --> 00:00:42,750
+Here is our model car wash, in Kecskemét, a county town south-east of Budapest.
+
+7
+00:00:42,830 --> 00:00:52,500
+The plot is 1,500 square metres on a busy road at the edge of town. Kärcher suggests at least that much for three bays with vacuums.
+
+8
+00:00:52,580 --> 00:00:58,350
+We buy the land, and put up four wash bays under one canopy, with two vacuum points.
+
+9
+00:00:58,430 --> 00:01:06,090
+Drivers pay by coin, card or phone and wash their own cars. You run it through a small company, beside your day job.
+
+10
+00:01:06,170 --> 00:01:19,860
+We show money in euros, at the central bank's rate of 27 November 2026, 369.70 forints to the euro. Where we guess, we say so.
+
+11
+00:01:22,860 --> 00:01:31,420
+First, what it costs to open, without VAT, which the company gets back, from a builders' guide for 2026, dealers and listings.
+
+12
+00:01:31,500 --> 00:01:43,140
+The biggest item is the land. Kecskemét plots run from about 7,400 forints a square metre for big industrial land to 48,000 for building plots.
+
+13
+00:01:43,220 --> 00:01:50,330
+We assume 25,000 forints a square metre, which makes €101,000 for the plot.
+
+14
+00:01:50,410 --> 00:02:01,080
+Each bay needs a heated slab with drains, for 2.5 to 5.5 million forints, and a steel canopy, for 2 to 3.8 million more.
+
+15
+00:02:01,160 --> 00:02:09,200
+The heart of it is the wash technology, the pumps, softener, water heater, controls, and terminals for coins, cards and an app.
+
+16
+00:02:09,280 --> 00:02:19,950
+The guide gives 25 to 58 million forints for four bays, and this spring a dealer offered two bays at a fair price of 19.9 million.
+
+17
+00:02:20,030 --> 00:02:29,840
+We take 38 million, about €103,000. Vacuums, a change machine and cameras add €14,600.
+
+18
+00:02:29,920 --> 00:02:36,360
+Dirty water must pass a sludge and oil trap before the sewer, for about €8,100.
+
+19
+00:02:36,440 --> 00:02:44,600
+The driveway, utility connections, plans, permits and first chemicals add about €67,400.
+
+20
+00:02:44,680 --> 00:02:57,100
+Altogether, opening costs about €369,000, or €268,000 without the land, inside the guide's range for four bays.
+
+21
+00:03:01,500 --> 00:03:09,640
+Few people have that to spare. So you put in 30 percent of your own, about €111,000, and borrow the rest.
+
+22
+00:03:09,720 --> 00:03:16,460
+Hungary has a state-backed loan for this, the Széchenyi Micro-loan MAX+, which new firms can get too.
+
+23
+00:03:16,540 --> 00:03:29,310
+Thanks to a state subsidy, its interest is fixed at 3 percent for up to ten years, against a central bank base rate of 5.5 percent. The lender will want security, such as a mortgage on the site.
+
+24
+00:03:29,390 --> 00:03:41,830
+Borrowing €258,000 over ten years means paying back about €29,900 a year, or 922,000 forints a month.
+
+25
+00:03:45,830 --> 00:03:53,350
+Now the takings. Self-service washes here charge by the minute, usually 100 to 300 forints.
+
+26
+00:03:53,430 --> 00:04:03,540
+We charge 300 forints a minute, and assume a 6-minute wash, which brings in 1,800 forints. One driver in three also vacuums.
+
+27
+00:04:03,620 --> 00:04:13,610
+How many cars? A 2023 business plan for a wash in Gyöngyös counted on about 26 a bay a day. We assume a more careful 12.
+
+28
+00:04:13,690 --> 00:04:19,960
+But the year isn't even. In January frost, a bay sees only about 7 cars a day.
+
+29
+00:04:20,040 --> 00:04:28,180
+In spring, with road salt and pollen to wash off, it climbs to over 15. Rainy weeks and summer holidays pull it back.
+
+30
+00:04:28,260 --> 00:04:36,630
+Over the year, that makes about 17,500 washes, and takings of €93,200.
+
+31
+00:04:36,710 --> 00:04:46,380
+But that includes 27 percent VAT, the EU's highest standard rate, so €19,800 goes to the tax office.
+
+32
+00:04:46,460 --> 00:04:53,030
+That leaves the company €73,400 of real takings.
+
+33
+00:04:57,030 --> 00:05:01,420
+Each wash uses about 80 litres of water, by Kärcher's figure.
+
+34
+00:05:01,500 --> 00:05:10,740
+Businesses pay one national tariff, since July 623 forints a cubic metre for water and 954 for sewage.
+
+35
+00:05:10,820 --> 00:05:16,360
+With the meter fees, water and sewage cost about €6,500 a year.
+
+36
+00:05:16,440 --> 00:05:29,430
+Electricity for the pumps, lights and frost protection costs about €5,100 at 2026 business prices, and gas to heat the water and the floor €3,800.
+
+37
+00:05:29,510 --> 00:05:38,680
+Foam, shampoo, wax and softener salt cost about 120 forints a wash, our guess, so €5,700.
+
+38
+00:05:38,760 --> 00:05:50,450
+Card fees and the link that reports every sale cost about €2,800, and we set aside 3 percent of the machines' price for repairs, €3,500.
+
+39
+00:05:50,530 --> 00:05:57,720
+Insurance, cleaning, security, an accountant, the bank and a phone add about €5,400.
+
+40
+00:05:57,800 --> 00:06:02,740
+And your own time? We pay you nothing here. What's left at the bottom is your pay.
+
+41
+00:06:02,820 --> 00:06:14,540
+Running costs come to about €32,700 a year. That leaves €40,700, before the loan, the wear and the taxes.
+
+42
+00:06:18,940 --> 00:06:27,780
+First, Kecskemét's local business tax takes 2 percent of the takings less materials and energy, about €1,100.
+
+43
+00:06:27,860 --> 00:06:36,550
+The machines wear out over about ten years, and the build over 25. That wear costs €17,700 a year.
+
+44
+00:06:36,630 --> 00:06:45,970
+In a typical year of the loan, interest takes €4,100. That leaves a profit of €17,800 before tax.
+
+45
+00:06:46,050 --> 00:06:55,420
+The company pays 9 percent corporate tax. The small business tax, KIVA, would take 10 percent of what you pay out, almost the same here.
+
+46
+00:06:55,500 --> 00:07:01,710
+We pick corporate tax, €1,600, and pay the rest out to you as a dividend.
+
+47
+00:07:01,790 --> 00:07:12,500
+On it you pay 15 percent income tax, and 13 percent social contribution tax, until your year's income reaches 7.7 million forints.
+
+48
+00:07:12,580 --> 00:07:21,220
+We count both in full. If the wash were your only job, you'd also owe social insurance, about €3,300 a year.
+
+49
+00:07:21,300 --> 00:07:29,120
+So here is the bottom line. In a typical year, the wash leaves you about €11,600.
+
+50
+00:07:29,200 --> 00:07:35,410
+For that, you work about two hours a day, collecting coins, cleaning, refilling, and fixing jams.
+
+51
+00:07:35,490 --> 00:07:44,230
+That's 728 hours a year, so you earn about €16 an hour, or 5,900 forints.
+
+52
+00:07:44,310 --> 00:07:54,730
+One catch. While the loan runs, repayments leave only about €8,000 of cash a year, as the rest of your profit pays off the loan.
+
+53
+00:07:58,730 --> 00:08:05,470
+Now the fair comparison. You could simply lend your €111,000 to the Hungarian state.
+
+54
+00:08:05,550 --> 00:08:15,070
+Its retail bond MÁP Plusz, series 2031/M6, pays 5 percent rising to 6 over five years.
+
+55
+00:08:15,150 --> 00:08:20,440
+That's a yield of 5.47 percent a year, and the interest is free of tax.
+
+56
+00:08:20,520 --> 00:08:27,010
+So your money alone would earn about €6,100 a year, for zero hours of work.
+
+57
+00:08:27,090 --> 00:08:39,300
+The wash leaves you €11,600. The extra €5,600 is what your 728 hours earn, about €7.70 an hour.
+
+58
+00:08:39,380 --> 00:08:47,050
+That's a little over twice the minimum wage per hour after tax, with all the risks of a business on top.
+
+59
+00:08:51,050 --> 00:08:57,370
+Now let's push it. With a loan 2 points dearer, you'd keep €9,700 a year.
+
+60
+00:08:57,450 --> 00:09:06,870
+If a rival opens nearby, or it's a rainy year, and takings fall by a fifth, you keep just €4,500, less than the bond.
+
+61
+00:09:06,950 --> 00:09:15,490
+If the forint weakens by 10 percent, imported machines, parts and chemicals cost more, and you keep €10,200.
+
+62
+00:09:15,570 --> 00:09:21,440
+And if electricity and gas cost half as much again, you keep €8,800.
+
+63
+00:09:21,520 --> 00:09:32,910
+Drought is a risk too. In August 2026, amid a water shortage, OMV shut all 130 of its own car washes in Hungary until further notice.
+
+64
+00:09:32,990 --> 00:09:38,740
+So the business stands or falls on one thing above all, the number of cars.
+
+65
+00:09:42,740 --> 00:09:48,530
+Each extra car per bay per day adds about €3,000 a year to what you keep.
+
+66
+00:09:48,610 --> 00:09:55,350
+Below about 8 cars a bay a day, the wash makes a loss. At about 10, it only matches the bond.
+
+67
+00:09:55,430 --> 00:10:05,020
+At 16 a day, still far below the Gyöngyös plan, it leaves you about €25,000, or €34 an hour.
+
+68
+00:10:05,100 --> 00:10:14,660
+So the version that works starts with the site, a busy spot near a supermarket or DIY store, as Kärcher advises, with no rival close by.
+
+69
+00:10:14,740 --> 00:10:19,510
+Prepaid cards and loyalty deals help keep regulars coming in winter.
+
+70
+00:10:19,590 --> 00:10:30,050
+And keep the build lean. This October, a Miskolc car wash firm in liquidation had its used kit valued at 20 million forints, about half the price of new.
+
+71
+00:10:30,130 --> 00:10:38,690
+The plain takeaway? A self-service wash isn't passive income. It's a part-time job that pays fairly, but only if the cars come.
+
+72
+00:10:38,770 --> 00:10:46,340
+Before you build, count the cars that pass, check your own prices and tariffs, and set it against the bond.

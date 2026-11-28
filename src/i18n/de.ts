@@ -3018,7 +3018,7 @@ export const de: Record<string, string> = {
   'Feet shot for each foot kept': 'Gedrehte Fuß pro behaltenem Fuß',
   'Final cut, minutes': 'Endfassung, Minuten',
   'The films': 'Die Filme',
-  'One long film for each section, 5 to 10 minutes.': 'Ein langer Film für jede Rubrik, 5 bis 10 Minuten.',
+  'One long film for each section.': 'Ein langer Film für jede Rubrik.',
   'English version': 'Englische Fassung',
   'Coming soon': 'Demnächst',
   'Cabinet of 18: {a} Smallholders, {b} Social Democrats, {c} Communists, {d} National Peasants': 'Kabinett aus 18: {a} Kleinlandwirte, {b} Sozialdemokraten, {c} Kommunisten, {d} Nationale Bauernpartei',
